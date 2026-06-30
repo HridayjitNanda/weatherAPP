@@ -27,12 +27,12 @@ cityInput.addEventListener("keypress", (e) => {
 });
 
 async function getWeather(city) {
-    localStorage.setItem("lastCity", city);
+if(city.trim()=="") return;
 
-    if (city.trim() === "") return;
-
-    try {
+localStorage.setItem("lastCity", city);
         const loading = document.getElementById("loading");
+    try {
+
 
 loading.classList.remove("hidden");
 
