@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Weather Station</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="sunny">
+
+<div class="scene">
+
+    <div class="sun"></div>
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+
+    <div class="rain"></div>
+
+    <div class="snow"></div>
+
+    <div class="stars"></div>
+
+</div>
+
+<header>
+
+    <h1>PIXEL WEATHER STATION</h1>
+
+    <div class="user-area">
+        <span id="welcomeUser"></span>
+        <button id="logoutBtn">LOGOUT</button>
+    </div>
+
+</header>
+
+<main>
+
+<section class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="ENTER CITY">
+
+<button id="searchBtn">
+SEARCH
+</button>
+
+</section>
+
+<section class="weather-card">
+
+<div class="weather-icon">
+☀
+</div>
+
+<h2 id="cityName">
+Search a City
+</h2>
+
+<h1 id="temperature">
+--
+</h1>
+
+<p id="condition">
+Waiting...
+</p>
+
+<div class="stats">
+
+<div class="stat">
+Humidity
+<span id="humidity">--</span>
+</div>
+
+<div class="stat">
+Wind
+<span id="wind">--</span>
+</div>
+
+<div class="stat">
+Feels Like
+<span id="feelsLike">--</span>
+</div>
+
+</div>
+
+</section>
+
+<section class="forecast">
+
+<h2>3 DAY FORECAST</h2>
+
+<div class="forecast-container">
+
+<div class="forecast-card">
+<h3>DAY 1</h3>
+<div>☀</div>
+<p>--°</p>
+</div>
+
+<div class="forecast-card">
+<h3>DAY 2</h3>
+<div>☁</div>
+<p>--°</p>
+</div>
+
+<div class="forecast-card">
+<h3>DAY 3</h3>
+<div>🌧</div>
+<p>--°</p>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
