@@ -54,6 +54,9 @@ SEARCH
 </section>
 
 <section class="weather-card">
+<div id="loading" class="loading hidden">
+    LOADING WEATHER...
+</div>
 
 <div class="weather-icon">
 ☀
@@ -94,32 +97,49 @@ Feels Like
 
 <section class="forecast">
 
-<h2>3 DAY FORECAST</h2>
+    <h2>3 DAY FORECAST</h2>
 
-<div class="forecast-container">
+    <div class="forecast-container">
 
-<div class="forecast-card">
-<h3>DAY 1</h3>
-<div>☀</div>
-<p>--°</p>
-</div>
+        <div class="forecast-card">
 
-<div class="forecast-card">
-<h3>DAY 2</h3>
-<div>☁</div>
-<p>--°</p>
-</div>
+            <h3>Day 1</h3>
 
-<div class="forecast-card">
-<h3>DAY 3</h3>
-<div>🌧</div>
-<p>--°</p>
-</div>
+            <div class="forecast-icon">☀</div>
 
-</div>
+            <p class="forecast-temp">--°C</p>
+
+            <small class="forecast-condition">Waiting...</small>
+
+        </div>
+
+        <div class="forecast-card">
+
+            <h3>Day 2</h3>
+
+            <div class="forecast-icon">☁</div>
+
+            <p class="forecast-temp">--°C</p>
+
+            <small class="forecast-condition">Waiting...</small>
+
+        </div>
+
+        <div class="forecast-card">
+
+            <h3>Day 3</h3>
+
+            <div class="forecast-icon">🌧</div>
+
+            <p class="forecast-temp">--°C</p>
+
+            <small class="forecast-condition">Waiting...</small>
+
+        </div>
+
+    </div>
 
 </section>
-
 </main>
 
 <script src="js/dashboard.js"></script>

@@ -27,10 +27,17 @@ cityInput.addEventListener("keypress", (e) => {
 });
 
 async function getWeather(city) {
+    localStorage.setItem("lastCity", city);
 
     if (city.trim() === "") return;
 
     try {
+        const loading = document.getElementById("loading");
+
+loading.classList.remove("hidden");
+
+searchBtn.disabled = true;
+searchBtn.textContent = "LOADING...";
 
         const response = await fetch(
             `https://api.weatherapi.com/v1/forecast.json?key=${API_KEY}&q=${city}&days=3`
@@ -44,11 +51,23 @@ async function getWeather(city) {
         }
 
         updateWeather(data);
+        loading.classList.add("hidden");
 
-    } catch (err) {
-        alert("Unable to fetch weather.");
-        console.error(err);
-    }
+searchBtn.disabled = false;
+searchBtn.textContent = "SEARCH";
+
+    }catch (err) {
+
+    loading.classList.add("hidden");
+
+    searchBtn.disabled = false;
+    searchBtn.textContent = "SEARCH";
+
+    alert("Unable to fetch weather.");
+
+    console.error(err);
+
+}
 }
 function updateWeather(data){
 
@@ -136,3 +155,6 @@ cards[index].querySelector("div").textContent=emoji;
 });
 
 }
+const lastCity = localStorage.getItem("lastCity") || "Delhi";
+
+getWeather(lastCity);
